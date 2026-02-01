@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+     <bean class="com.cg.beans.Employee" id="empId">
+    <property name="name" value="Gopi"></property>
+    <property name="role" value="Mandepudi"></property>
+    <property name="salary" value="4500000"></property>
+    <property name="mob_num" value="2382729383"></property>
+    
+    </bean>
+    
+    
+    
+    
+    
+    
+    
+    
+
+</beans>
